@@ -1,0 +1,163 @@
+---
+format: 
+  html:
+    css: intern.css   
+    toc: true
+    toc-title: "Contents"
+    theme: default
+---
+# Home
+<div class="header">
+  <img src="pic.JPG" alt="Profile photo" class="profile-photo">
+  <div class="header-text">
+# <span id="my-name">Chih-Yi Hung</span>
+
+### Bachelor of Science (Pharmacology & Medicinal Chemistry)
+  </div>
+</div>
+
+::: {.gray-box}
+
+BSc (Pharmacology & Medicinal Chemistry), The University of Sydney  
+
+📍 Currently based in Sydney, Australia  
+📧 chisahung11@gmail.com  
+📞 Australia: +61 416 935 750 | Taiwan: +886 975 322 510
+:::
+
+---
+
+An undergraduate student majoring in Pharmacology and Medicinal Chemistry at The University of Sydney.  
+
+This site showcases a selection of my independent research projects and internship experience that reflect my laboratory, analytical, and scientific communication skills.
+
+# Research Projects
+
+## Pharmacology
+
+### 1. Substrate Specificity and Inhibitor Sensitivity of AChE and BuChE
+**Summary:**  
+
+::: {.gray-box}
+Compared enzymatic activity between acetylcholinesterase (AChE) and butyrylcholinesterase (BuChE) using phenol red assay to evaluate substrate affinity and inhibitor response.
+:::
+
+**Techniques:**  
+Enzyme kinetics, inhibitor assays, absorbance spectroscopy  
+
+📄 <a href="Substrate Specificity and Inhibitor Sensitivity of AChE and BuChE Report.pdf" target="_blank" class="pdf-link">
+Download Full Report (PDF)
+</a>
+
+
+---
+
+### 2. Pharmacological Investigation of Distension-Induced Peristalsis in the Small Intestine 
+**Summary:**  
+
+::: {.gray-box}
+Investigated neural and myogenic mechanisms underlying intestinal motility, and evaluated the impact of pharmacological blockers such as lignocaine and atropine.
+:::
+
+**Techniques:**  
+Isolated organ bath, muscle contraction recording, pharmacological antagonists  
+
+📄 <a href="Pharmacological Investigation of Distension-Induced Peristalsis in the Small Intestine .pdf" target="_blank" class="pdf-link">
+Download Full Report (PDF)
+</a>
+
+---
+
+## Medicinal Chemistry
+
+### 3. Characterization and Stoichiometry of the Copper(II)-SBH Complex
+**Summary:** 
+
+::: {.gray-box}
+Determined the binding stoichiometry of the Cu(II)-SBH complex through UV–Vis spectroscopy and Job’s plot analysis.
+:::
+
+**Techniques:**  
+Coordination chemistry, UV–Vis spectroscopy, Job’s method  
+
+📄 <a href="Substrate Specificity and Inhibitor Sensitivity of AChE and BuChE Report.pdf" target="_blank" class="pdf-link">
+Download Full Report (PDF)
+</a>
+
+---
+
+### 4. Synthesis of a Dye-Labelled Lysozyme Conjugate
+**Summary:** 
+
+::: {.gray-box}
+Synthesised a fluorescently tagged lysozyme via amide coupling and characterised the conjugate using SDS-PAGE and fluorescence spectroscopy.
+:::
+
+**Techniques:**  
+Column chromatography, Protein conjugation, SDS-PAGE, Fluorescence spectroscopy, NMR, IR  
+
+📄 <a href="Synthesis of a Dye-Labelled Lysozyme Conjugate Report.pdf" target="_blank" class="pdf-link">
+Download Full Report (PDF)
+</a>
+
+
+# Internship
+
+### Organic Synthesis and Structural Characterization  
+**Institution:** Department of Chemistry, Soochow University  
+**Supervisor:** Prof. Yan-Duo Lin  
+**Duration:** June 2025 – July 2025  
+
+**Project Summary:**  
+
+::: {.gray-box}
+Conducted organic synthesis aimed at developing efficient molecules for self-assembled monolayers in solar cell applications. Work included multi-step synthesis, purification, and structural characterization via NMR spectroscopy.
+:::
+
+**Reflection:**  
+
+::: {.gray-box}
+This internship strengthened my experimental design and analytical reasoning.  
+When faced with low yields, I optimized reaction conditions and explored alternative routes.  
+The experience deepened my interest in synthetic and medicinal chemistry research.
+:::
+
+
+**Techniques:**  
+Organic synthesis, column chromatography, NMR spectroscopy, reaction optimization  
+
+
+📄 <a href="Chih-Yi Hung internship lab report.pdf" target="_blank" class="pdf-link">
+Download Full Report (PDF)
+</a>
+---
+
+# Skills
+
+### Laboratory Techniques
+- Enzyme kinetics and inhibition assays  
+- Protein purification and SDS-PAGE  
+- Spectroscopic analysis (UV–Vis, fluorescence, NMR, IR)  
+- Organic synthesis and purification  
+
+### Analytical & Computational Tools
+- Microsoft Office (PowerPoint, Excel, Word, Outlook)
+- R Studio (data visualization, curve fitting, statistical analysis)  
+- GraphPad Prism, Excel (kinetic analysis)  
+- ChemDraw (spectral interpretation)  
+
+### Communication
+- Scientific writing and report preparation (English & Mandarin)  
+- Data presentation and figure design  
+- Team collaboration and problem-solving
+
+# Contact
+
+📧 Email: chisahung11@gmail.com  
+🔗 LinkedIn: [linkedin.com/in/chihyihung](https://www.linkedin.com/in/chih-yi-hung11/)  
+
+---
+I am currently seeking research assistant opportunities in biochemistry, pharmacology, and medicinal chemistry-related laboratories.  
+
+Please feel free to reach out for collaboration or discussion.
+

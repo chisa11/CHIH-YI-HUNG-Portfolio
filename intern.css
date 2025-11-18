@@ -1,0 +1,145 @@
+:root {
+  --deep-blue: #1E3A5F;   /* 深藍主色 */
+  --light-blue: #E6EEF7;  /* 淺藍背景或分隔線 */
+  --text-dark: #1A1A1A;   /* 主要文字顏色 */
+  --text-light: #FFFFFF;  /* 白字，用在深色底上 */
+  --accent: #4A90E2;      /* 輔助亮藍，用在連結或hover */
+}
+
+/* 頁首（Header）結構 */
+.header {
+  display: flex;
+  align-items: center;
+  background-color: var(--deep-blue);
+  color: var(--text-light);
+  padding: 30px;
+  border-radius: 10px;
+}
+
+.profile-photo {
+  width: 120px;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-right: 25px;
+}
+
+.header-text h1 {
+  font-size: 2em;
+  margin: 0;
+}
+
+.header-text h3 {
+  font-size: 1.1em;
+  font-weight: normal;
+  color: white;
+}
+/* 整體頁面背景與內容樣式 */
+body {
+  font-family: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
+  background-color: white;
+  color: var(--text-dark);
+  margin: 40px;
+  line-height: 1.6;
+}
+
+section {
+  margin-top: 40px;
+}
+
+a {
+  color: var(--accent);
+  text-decoration: none;
+}
+a:hover {
+  text-decoration: underline;
+}
+
+
+h1 {
+  color: black;
+  border-bottom: 3px solid var(--accent);
+  padding-bottom: 8px;
+}
+#my-name {
+  color: white; /* 僅這個 span 變為白色 */
+}
+
+h2 {
+  color: navy;
+  margin-top: 30px;
+}
+
+h3 {
+  font-size: 1.25em;   /* 預設大約是 1.25em，可改小 */
+  font-weight: 600;   /* 字粗 */
+  color: black;     /* 保持一致 */
+  margin-top: 1.5em;
+}
+
+.gray-box {
+  background-color: #f2f2f2;
+  padding: 15px;
+  border-radius: 8px;
+  margin-top: 1em;
+  margin-bottom: 1em;
+}
+/* 斜粗體文字保持黑色 */
+strong em,
+em strong {
+  color: Red;  /* 黑色 */
+}
+
+/* 所有純粗體文字變紅色 */
+strong {
+  color: black;    /* 純粗體紅色 */
+}
+
+
+
+/* 美化目錄區塊 */
+#TOC {
+  background-color: #f8f9fa;
+  padding: 20px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  font-size: 14px;
+  width: 200px;
+}
+
+/* TOC 連結基本樣式 */
+#TOC a {
+  text-decoration: none;
+  color: #222222;       /* 深灰文字 */
+  padding: 4px 8px;
+  display: block;
+  border-radius: 5px;
+  background-color: #f6f6f6;  /* 淺灰背景 */
+  transition: background-color 0.3s, color 0.3s;
+}
+
+/* 滑鼠懸停效果 */
+#TOC a:hover,
+#TOC a:visited:hover {
+  background-color: #e0e0e0;  /* 懸停比背景深一點的灰 */
+  color: #222222;              /* 保持深灰色文字，不變藍 */
+}
+
+/* 高亮目前選取項目 */
+#TOC a.active,
+#TOC a.active:visited {
+  background-color: #222222;  /* 黑色背景 */
+  color: #ffffff;             /* 白色文字 */
+}
+a.pdf-link {
+  color: #1a4b84; /* 基本深藍 */
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.2s ease, text-shadow 0.2s ease;
+}
+
+a.pdf-link:hover {
+  color: #2f73d2; /* 亮一點的藍 */
+  text-shadow: 0 0 8px rgba(47, 115, 210, 0.5); /* 輕微發光效果 */
+}
+
